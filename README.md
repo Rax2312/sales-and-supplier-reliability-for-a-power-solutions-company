@@ -68,6 +68,8 @@ Data preparation involved manual verification, handling missing values, correcti
 
 \### 1. Sales Analysis and Forecasting
 
+
+
 \- Descriptive statistical analysis using Pandas.
 
 \- Monthly sales trend analysis and three-month moving averages.
@@ -82,6 +84,8 @@ Data preparation involved manual verification, handling missing values, correcti
 
 \### 2. Product Segmentation and Revenue Prioritization
 
+
+
 \- \*\*HML Classification:\*\* Categorizing products into High, Medium, and Low revenue contributors.
 
 \- \*\*ABC Analysis:\*\* Applying the 70–20–10 revenue contribution approach to prioritize products.
@@ -91,6 +95,8 @@ Data preparation involved manual verification, handling missing values, correcti
 
 
 \### 3. Supplier Contribution and Risk Analysis
+
+
 
 \- Identifying the top suppliers based on invoice frequency.
 
@@ -105,6 +111,8 @@ Data preparation involved manual verification, handling missing values, correcti
 
 
 \### 4. Customer Segmentation and Retention
+
+
 
 \- Customer segmentation using Recency, Frequency, and Variety (RMF) metrics.
 
@@ -138,6 +146,8 @@ Data preparation involved manual verification, handling missing values, correcti
 
 \### Sales Forecasting
 
+
+
 \- Historical sales showed considerable monthly fluctuations, with peaks exceeding ₹11 lakhs and a decline to below ₹5 lakhs in March 2025.
 
 \- Prophet forecasts indicated continued revenue instability and a declining long-term trend.
@@ -147,6 +157,8 @@ Data preparation involved manual verification, handling missing values, correcti
 
 
 \### Product Prioritization
+
+
 
 \- Six high-revenue products emerged as important contributors to overall sales.
 
@@ -160,6 +172,8 @@ Data preparation involved manual verification, handling missing values, correcti
 
 \### Supplier Reliability
 
+
+
 \- Approximately 78% of IC-based purchases were concentrated among two suppliers: Malabar Metals and MS Traders.
 
 \- Solar component procurement was also concentrated, with Star Enterprises and Amrutha Marketing accounting for over 65% of purchases.
@@ -169,6 +183,8 @@ Data preparation involved manual verification, handling missing values, correcti
 
 
 \### Customer Retention
+
+
 
 \- The calculated customer retention rate was \*\*41.89%\*\*.
 
@@ -263,5 +279,4 @@ The original sales and supplier procurement datasets were obtained from Prism Ad
 
 
 \*This project demonstrates the application of data management, exploratory data analysis, time-series forecasting, product segmentation, supplier risk assessment, and customer analytics to practical business challenges in a small manufacturing enterprise.\*
-
 
