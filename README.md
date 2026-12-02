@@ -1,48 +1,28 @@
-\# Sales and Supplier Reliability for a Power Solutions Company
+# Sales and Supplier Reliability for a Power Solutions Company
 
+## Project Overview
 
+This project was undertaken as part of the **Business Data Management (BDM) Capstone Project** at the Indian Institute of Technology Madras (IITM).
 
-\## Project Overview
-
-
-
-This project was undertaken as part of the \*\*Business Data Management (BDM) Capstone Project\*\* at the Indian Institute of Technology Madras (IITM).
-
-
-
-The study focuses on \*\*Prism Adzen\*\*, a micro-scale power solutions manufacturing enterprise based in Palakkad, Kerala, India. The company operates across both B2B and B2C segments, specializing in batteries, UPS systems, inverters, solar panels, and related electrical components.
-
-
+The study focuses on **Prism Adzen**, a micro-scale power solutions manufacturing enterprise based in Palakkad, Kerala, India. The company operates across both B2B and B2C segments, specializing in batteries, UPS systems, inverters, solar panels, and related electrical components.
 
 The project uses historical sales and supplier procurement data to identify business challenges and develop data-driven recommendations for revenue stabilization, supplier risk mitigation, and customer retention.
 
-
-
-\## Business Objectives
-
-
+## Business Objectives
 
 The project addresses four key objectives:
 
+1. **Sales Forecasting:** Identify sales trends, forecast future revenue, and improve inventory planning.
 
+2. **Supplier Reliability:** Evaluate supplier contribution and reduce procurement risks arising from supplier overdependence.
 
-1\. \*\*Sales Forecasting:\*\* Identify sales trends, forecast future revenue, and improve inventory planning.
+3. **Customer Retention:** Analyze customer purchasing behaviour and identify potential churn risks.
 
-2\. \*\*Supplier Reliability:\*\* Evaluate supplier contribution and reduce procurement risks arising from supplier overdependence.
+4. **Market Competitiveness:** Recommend strategies to improve customer engagement and local brand visibility.
 
-3\. \*\*Customer Retention:\*\* Analyze customer purchasing behaviour and identify potential churn risks.
-
-4\. \*\*Market Competitiveness:\*\* Recommend strategies to improve customer engagement and local brand visibility.
-
-
-
-\## Dataset Overview
-
-
+## Dataset Overview
 
 The analysis uses primary business data collected from Prism Adzen's internal records and physical invoices.
-
-
 
 | Dataset | Records | Attributes | Period |
 
@@ -52,231 +32,154 @@ The analysis uses primary business data collected from Prism Adzen's internal re
 
 | Supplier Procurement | 2,388 | 12 | Oct 2023 – May 2025 |
 
-
-
 The datasets capture transaction-level information, including product descriptions, quantities, prices, customer details, supplier information, and tax breakdowns.
-
-
 
 Data preparation involved manual verification, handling missing values, correcting formatting inconsistencies, standardizing product and supplier names, and categorizing procurement items.
 
+## Methodology
 
+### 1. Sales Analysis and Forecasting
 
-\## Methodology
+- Descriptive statistical analysis using Pandas.
 
+- Monthly sales trend analysis and three-month moving averages.
 
+- Time-series forecasting using Facebook Prophet.
 
-\### 1. Sales Analysis and Forecasting
+- Quarterly and yearly seasonality analysis.
 
+- Monte Carlo simulation for forecast uncertainty and scenario planning.
 
+### 2. Product Segmentation and Revenue Prioritization
 
-\- Descriptive statistical analysis using Pandas.
+- **HML Classification:** Categorizing products into High, Medium, and Low revenue contributors.
 
-\- Monthly sales trend analysis and three-month moving averages.
+- **ABC Analysis:** Applying the 70–20–10 revenue contribution approach to prioritize products.
 
-\- Time-series forecasting using Facebook Prophet.
+- **Sales vs. Price Analysis:** Examining the relationship between average selling price and sales volume.
 
-\- Quarterly and yearly seasonality analysis.
+### 3. Supplier Contribution and Risk Analysis
 
-\- Monte Carlo simulation for forecast uncertainty and scenario planning.
+- Identifying the top suppliers based on invoice frequency.
 
+- Monthly procurement and category-wise purchase analysis.
 
+- Supplier coverage heatmaps.
 
-\### 2. Product Segmentation and Revenue Prioritization
+- Calculating supplier dependency percentages.
 
+- Categorizing supplier dependency into High, Moderate, and Low risk.
 
+### 4. Customer Segmentation and Retention
 
-\- \*\*HML Classification:\*\* Categorizing products into High, Medium, and Low revenue contributors.
+- Customer segmentation using Recency, Frequency, and Variety (RMF) metrics.
 
-\- \*\*ABC Analysis:\*\* Applying the 70–20–10 revenue contribution approach to prioritize products.
+- Identifying regular, at-risk, and likely churned customers.
 
-\- \*\*Sales vs. Price Analysis:\*\* Examining the relationship between average selling price and sales volume.
+- Calculating the overall customer retention rate.
 
+- Identifying frequent business customers for targeted engagement.
 
+## Tools and Technologies
 
-\### 3. Supplier Contribution and Risk Analysis
+- **Programming:** Python
 
+- **Data Manipulation:** Pandas, NumPy
 
+- **Visualization:** Matplotlib
 
-\- Identifying the top suppliers based on invoice frequency.
+- **Time-Series Forecasting:** Facebook Prophet
 
-\- Monthly procurement and category-wise purchase analysis.
+- **Analysis Environment:** Google Colab
 
-\- Supplier coverage heatmaps.
+## Key Findings
 
-\- Calculating supplier dependency percentages.
+### Sales Forecasting
 
-\- Categorizing supplier dependency into High, Moderate, and Low risk.
+- Historical sales showed considerable monthly fluctuations, with peaks exceeding ₹11 lakhs and a decline to below ₹5 lakhs in March 2025.
 
+- Prophet forecasts indicated continued revenue instability and a declining long-term trend.
 
+- Seasonal patterns highlighted potential opportunities for improved inventory and promotional planning.
 
-\### 4. Customer Segmentation and Retention
+### Product Prioritization
 
+- Six high-revenue products emerged as important contributors to overall sales.
 
+- ABC analysis identified six Category A products contributing approximately 70% of total revenue.
 
-\- Customer segmentation using Recency, Frequency, and Variety (RMF) metrics.
+- Nineteen Category C products collectively contributed only around 10% of revenue.
 
-\- Identifying regular, at-risk, and likely churned customers.
+- High-volume, lower-priced products demonstrated stronger recurring sales patterns than premium products.
 
-\- Calculating the overall customer retention rate.
+### Supplier Reliability
 
-\- Identifying frequent business customers for targeted engagement.
+- Approximately 78% of IC-based purchases were concentrated among two suppliers: Malabar Metals and MS Traders.
 
+- Solar component procurement was also concentrated, with Star Enterprises and Amrutha Marketing accounting for over 65% of purchases.
 
+- This concentration exposed the business to potential supply disruptions.
 
-\## Tools and Technologies
+### Customer Retention
 
+- The calculated customer retention rate was **41.89%**.
 
+- RMF segmentation classified approximately 12% of customers as Regular, 30% as At Risk, and 58% as Likely Churned.
 
-\- \*\*Programming:\*\* Python
+- A small group of frequent business customers accounted for repeated transactions.
 
-\- \*\*Data Manipulation:\*\* Pandas, NumPy
-
-\- \*\*Visualization:\*\* Matplotlib
-
-\- \*\*Time-Series Forecasting:\*\* Facebook Prophet
-
-\- \*\*Analysis Environment:\*\* Google Colab
-
-
-
-\## Key Findings
-
-
-
-\### Sales Forecasting
-
-
-
-\- Historical sales showed considerable monthly fluctuations, with peaks exceeding ₹11 lakhs and a decline to below ₹5 lakhs in March 2025.
-
-\- Prophet forecasts indicated continued revenue instability and a declining long-term trend.
-
-\- Seasonal patterns highlighted potential opportunities for improved inventory and promotional planning.
-
-
-
-\### Product Prioritization
-
-
-
-\- Six high-revenue products emerged as important contributors to overall sales.
-
-\- ABC analysis identified six Category A products contributing approximately 70% of total revenue.
-
-\- Nineteen Category C products collectively contributed only around 10% of revenue.
-
-\- High-volume, lower-priced products demonstrated stronger recurring sales patterns than premium products.
-
-
-
-\### Supplier Reliability
-
-
-
-\- Approximately 78% of IC-based purchases were concentrated among two suppliers: Malabar Metals and MS Traders.
-
-\- Solar component procurement was also concentrated, with Star Enterprises and Amrutha Marketing accounting for over 65% of purchases.
-
-\- This concentration exposed the business to potential supply disruptions.
-
-
-
-\### Customer Retention
-
-
-
-\- The calculated customer retention rate was \*\*41.89%\*\*.
-
-\- RMF segmentation classified approximately 12% of customers as Regular, 30% as At Risk, and 58% as Likely Churned.
-
-\- A small group of frequent business customers accounted for repeated transactions.
-
-
-
-\## Business Recommendations
-
-
+## Business Recommendations
 
 Based on the findings, the project proposes:
 
+- Using sales forecasts to improve inventory planning and prepare for seasonal demand fluctuations.
 
+- Prioritizing high-revenue products through reorder point planning.
 
-\- Using sales forecasts to improve inventory planning and prepare for seasonal demand fluctuations.
+- Introducing EMI options for high-value products and bundling complementary products.
 
-\- Prioritizing high-revenue products through reorder point planning.
+- Diversifying IC-based and solar component suppliers to reduce procurement concentration.
 
-\- Introducing EMI options for high-value products and bundling complementary products.
+- Developing a supplier rating tracker based on delivery speed, quality, and reliability.
 
-\- Diversifying IC-based and solar component suppliers to reduce procurement concentration.
+- Introducing customer follow-ups, feedback collection, and repeat-purchase incentives.
 
-\- Developing a supplier rating tracker based on delivery speed, quality, and reliability.
+- Improving local visibility through seasonal promotions, social media, and community engagement.
 
-\- Introducing customer follow-ups, feedback collection, and repeat-purchase incentives.
+## Project Reports
 
-\- Improving local visibility through seasonal promotions, social media, and community engagement.
+The project documentation is available in the [`reports/`](reports/) directory:
 
+1. **Midterm Report:** `22f3002775_Midterm_Report_BDM.pdf`
 
+2. **Final Report:** `22f3002775_Final_Report_BDM.pdf`
 
-\## Project Reports
+3. **Project Presentation:** `BUSINESS DATA MANAGEMENT PROJECT.pdf`
 
-
-
-The project documentation is available in the \[`reports/`](reports/) directory:
-
-
-
-1\. \*\*Midterm Report:\*\* `22f3002775\_Midterm\_Report\_BDM.pdf`
-
-2\. \*\*Final Report:\*\* `22f3002775\_Final\_Report\_BDM.pdf`
-
-3\. \*\*Project Presentation:\*\* `BUSINESS DATA MANAGEMENT PROJECT.pdf`
-
-
-
-\## Analysis Notebook
-
-
+## Analysis Notebook
 
 The data analysis and modelling were performed using Google Colab.
 
+[Open Google Colab Notebook](https://colab.research.google.com/drive/1X2dnb-i1JArrELICQpzrhjAc4eaExeLA?usp=sharing)
 
-
-\[Open Google Colab Notebook](https://colab.research.google.com/drive/1X2dnb-i1JArrELICQpzrhjAc4eaExeLA?usp=sharing)
-
-
-
-\## Datasets
-
-
+## Datasets
 
 The original sales and supplier procurement datasets were obtained from Prism Adzen's internal business records.
 
+- Sales Dataset: [Add Dataset Link]
 
+- Supplier Dataset: [Add Dataset Link]
 
-\- Sales Dataset: \[Add Dataset Link]
+## Academic Context
 
-\- Supplier Dataset: \[Add Dataset Link]
+**Course:** Business Data Management (BSMS2001P)
 
+**Institution:** Indian Institute of Technology Madras
 
+**Project Type:** BDM Capstone Project
 
-\## Academic Context
+**Organization Studied:** Prism Adzen, Palakkad, Kerala
 
+---
 
-
-\*\*Course:\*\* Business Data Management (BSMS2001P)  
-
-\*\*Institution:\*\* Indian Institute of Technology Madras  
-
-\*\*Project Type:\*\* BDM Capstone Project  
-
-\*\*Organization Studied:\*\* Prism Adzen, Palakkad, Kerala
-
-
-
-\---
-
-
-
-\*This project demonstrates the application of data management, exploratory data analysis, time-series forecasting, product segmentation, supplier risk assessment, and customer analytics to practical business challenges in a small manufacturing enterprise.\*
-
+_This project demonstrates the application of data management, exploratory data analysis, time-series forecasting, product segmentation, supplier risk assessment, and customer analytics to practical business challenges in a small manufacturing enterprise._
